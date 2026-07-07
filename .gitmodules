@@ -1,0 +1,6 @@
+[submodule "Svelte/PrimeraPagina"]
+	path = Svelte/PrimeraPagina
+	url = https://github.com/DiligentOtter/learningSvelete.git
+[submodule "Svelte/Sierra-Banco-Front"]
+	path = Svelte/Sierra-Banco-Front
+	url = https://github.com/DiligentOtter/pic-saw-frontend.git
